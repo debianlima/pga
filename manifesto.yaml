@@ -274,6 +274,28 @@ entradas:
   - pga-delegation-gate
   produz: pga-delegation-human-view
   aceite: tests/test_pga_delegation.py
+- id: 37
+  caminho: pga_authorization.py
+  tipo: codigo
+  status: pendente
+  produz: pga-authorization-validator
+  aceite: tests/test_pga_authorization.py
+- id: 38
+  caminho: tests/test_pga_authorization.py
+  tipo: teste
+  status: pendente
+  consome:
+  - pga-authorization-validator
+  produz: pga-authorization-gate
+  aceite: tests/test_pga_authorization.py
+- id: 39
+  caminho: docs/U-PGA-11-autorizacao-revogacao.md
+  tipo: documentacao
+  status: pendente
+  consome:
+  - pga-authorization-gate
+  produz: pga-authorization-human-view
+  aceite: tests/test_pga_authorization.py
 auxiliar_construcao_conciliacao:
   habilitado: true
   papel: auxiliar

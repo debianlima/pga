@@ -79,3 +79,10 @@
 - Limite declarado: HMAC compartilhado em DEV; produção exige assinatura assimétrica.
 - Sem emissão de grant, runtime, scheduler ou lease; issue pga#1 aguarda revisão.
 
+## PGA-N02 — autorização no fornecedor e revogação (DEV)
+- Candidato `U-PGA-11`: verifica grant PGA-N01, revogação versionada, replay e escopo por operação.
+- Separa `read`, `copy` e `invoke`; nega cross-scope, revogado, versão antiga e replay.
+- `tests/test_pga_authorization.py`: 15/15 PASS; `authority_effect=NONE`.
+- Limite: cache de replay em memória; sem fornecedor real/cópia física.
+- Issue pga#2 aguarda revisão.
+
