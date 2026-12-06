@@ -252,6 +252,28 @@ entradas:
   status: aceito
   produz: pga-unit-telemetry-log
   aceite: tests/verify_project.py
+- id: 34
+  caminho: pga_delegation.py
+  tipo: codigo
+  status: pendente
+  produz: pga-delegation-validator
+  aceite: tests/test_pga_delegation.py
+- id: 35
+  caminho: tests/test_pga_delegation.py
+  tipo: teste
+  status: pendente
+  consome:
+  - pga-delegation-validator
+  produz: pga-delegation-gate
+  aceite: tests/test_pga_delegation.py
+- id: 36
+  caminho: docs/U-PGA-10-delegacao-federada.md
+  tipo: documentacao
+  status: pendente
+  consome:
+  - pga-delegation-gate
+  produz: pga-delegation-human-view
+  aceite: tests/test_pga_delegation.py
 auxiliar_construcao_conciliacao:
   habilitado: true
   papel: auxiliar
