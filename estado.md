@@ -72,3 +72,10 @@
 - os dados externos de Sentinel/EduMonitor/Controle Docente presentes no snapshot `b8ee38c1...` são observações históricas daquele corte, não autoridade viva nem promoção automática.
 - fronteiras PGA/PGDMD permanecem inalteradas: `PGDMD_ACCESSORY_OF_PGA`, sem scheduler/runtime/grants próprios; Project-Skill permanece `pga-project@0.4.0`.
 - `DELTA_INVENTORY=PASS`; `LEARNING_PRESERVED=PASS`; nenhum force-push e nenhuma tag histórica alterada.
+
+## PGA-N01 — delegação federada (DEV)
+- Candidato `U-PGA-10`: validador HMAC-SHA256 + cadeia (`root`, `parent_delegation_id`, `depth`, `parent_scope`).
+- `tests/test_pga_delegation.py`: 23/23 PASS; `authority_effect=NONE`.
+- Limite declarado: HMAC compartilhado em DEV; produção exige assinatura assimétrica.
+- Sem emissão de grant, runtime, scheduler ou lease; issue pga#1 aguarda revisão.
+
