@@ -86,3 +86,9 @@
 - Limite: cache de replay em memória; sem fornecedor real/cópia física.
 - Issue pga#2 aguarda revisão.
 
+## Reconciliação de retomada (2026-12-07T02:40Z)
+- issues #1 e #2 fechadas em `2026-12-06T07:51Z` e `2026-12-06T08:02Z`; as linhas "aguarda revisão" acima são históricas.
+- gates reexecutados nesta retomada: 38/38 testes (delegação 23 + autorização 15); `PGA_PROJECT_VERIFY=PASS`; `PGA_RELEASE_1_0=PASS GATES=10/10`; `U05..U09=PASS`.
+- `AUTHORITY_EFFECT=NONE`, ausência de scheduler/lease/runtime e imutabilidade de `VERSION=1.0.0` preservados.
+- pendências fora deste repositório: `governanca-operacional-de-ambientes@0.1.4` (`em_curso` por portões de uso real) e H06 humano.
+
